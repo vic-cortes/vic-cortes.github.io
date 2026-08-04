@@ -1,0 +1,167 @@
+{
+  "profile": {
+    "name": "Víctor Cortés",
+    "title": "Engineer / Developer",
+    "photo": "assets/photo-placeholder.svg",
+    "contacts": [
+      { "type": "linkedin", "label": "/victorcortesdatum", "href": "https://linkedin.com/in/victorcortesdatum" },
+      { "type": "email", "label": "vmcortesf@gmail.com", "href": "mailto:vmcortesf@gmail.com" },
+      { "type": "phone", "label": "+52(844)160-1711", "href": "tel:+528441601711" }
+    ]
+  },
+  "summary": "As an entrepreneur discipline is the best skill to acquire. Working as an Engineer, data analyst, backend and fullstack developer I've realized there's only one constant in the way and is commitment and self learning.",
+  "experience": [
+    {
+      "role": "Sr Python Developer",
+      "tag": "Fullstack",
+      "company": "Unosquare",
+      "project": null,
+      "dates": "August 2022 - Current",
+      "description": "Development for new requirements in HBSO platform. Fix for issues and bugs.",
+      "achievements": [],
+      "technologies": ["Python", "MySQL", "Vue", "Docker", "Django"]
+    },
+    {
+      "role": "Software Engineer",
+      "tag": "Integrations",
+      "company": "99 minutos",
+      "project": null,
+      "dates": "March 2022 - July 2022",
+      "description": "Development for integrations among client and 99 minutos platform. Integrations include:",
+      "achievements": [
+        "Place Orders through email and file (typically xlsx file). Using Laravel Vapor",
+        "Match status codes for 99 and client for webhook"
+      ],
+      "technologies": ["Python", "AWS/Lambda", "Laravel", "Cloud run", "Serverless"]
+    },
+    {
+      "role": "Backend developer",
+      "tag": "Cloud Platform",
+      "company": "CUVITEK / Audi de México",
+      "project": null,
+      "dates": "July 2021 - March 2022",
+      "description": "Development for a SaaS inhouse platform using AWS Microservices. Suppliers can validate files in order to continue their logistic process.",
+      "achievements": [],
+      "technologies": ["Python", "Lambda", "SQS", "DynamoDB", "Amplify"]
+    },
+    {
+      "role": "Backend Developer",
+      "tag": "FREELANCE",
+      "subtag": "Web scraping and backend developer",
+      "company": "Byprice",
+      "project": null,
+      "dates": "July 2021 - December 2021",
+      "description": "Web scraper development and maintenance for retail companies. Development RESTful APIs.",
+      "achievements": [
+        "Web Crawler for retail pages.",
+        "New backend service for byprice platform."
+      ],
+      "technologies": ["Python", "GCP", "Docker", "Cloud run"]
+    },
+    {
+      "role": "Full Stack developer",
+      "tag": "FREELANCE",
+      "subtag": "Audit Platform",
+      "company": "Altos Hornos de México",
+      "project": null,
+      "dates": "2018 - 2021",
+      "description": "Audit platform development for \"Secretaria del trabajo\" Norms. Description: Auditors can audit an specific area from their device (tablet). The managers know the progress of the audit and the area. If necessary, managers have a dashboard with interactive visualizations. If necessary a report can be export to PDF.",
+      "achievements": [
+        "Manager and auditors know the progress on real time.",
+        "Automated PDF reports.",
+        "History record for each audit.",
+        "Remove of the paper audits."
+      ],
+      "technologies": ["Python / Flask / ETL", "Docker", "R", "HTML/CSS", "Javascript", "MySQL", "Mongo", "AWS"],
+      "subproject": {
+        "title": "CPK/PPK real time Dashboard",
+        "description": "Development of a hot rolling Process data visualization. Description: Raw data is retrieve from excel files, then is process the data and computed the CPK and PPK. All the information is stored in NoSQL (Mongodb) & SQL (MySQL). Interactive data visualization is plotted with D3.js, reports can be export as PDF."
+      }
+    },
+    {
+      "role": "Backend Developer",
+      "tag": "FREELANCE",
+      "subtag": "Micro services Backend",
+      "company": "Delmar Technology group",
+      "project": null,
+      "dates": "August 2018 - January 2019",
+      "description": "Support and development for backend API. Main activities: Debugging and development",
+      "achievements": [],
+      "technologies": ["Python/Flask", "Docker", "MySQL", "AWS"]
+    },
+    {
+      "role": "Data Analyst",
+      "tag": "FREELANCE",
+      "subtag": "Product Classification",
+      "company": "Altos Hornos de México",
+      "project": null,
+      "dates": "August 2015 - August 2016",
+      "description": "Development for a statistical model for product classification with process data. Model can \"detect\" defects within the product with input process data.",
+      "achievements": [],
+      "technologies": ["Python/Flask / ETL", "R-project", "SVM", "XLSX", "AWS"]
+    }
+  ],
+  "otherProjects": [
+    {
+      "title": "Web scraping",
+      "tag": "FREELANCE",
+      "subtitle": "Data scraping for social events pages",
+      "company": "Private Agency",
+      "dates": "September 2020",
+      "description": "Data scraped from public events html-pages from Monterrey Nuevo León. Some data retrieved were: Location, date, price, event url, among others. Some pages needed to use Selenium and other one with request. All pages were parse with Beautifulsoup library.",
+      "technologies": ["Python", "requests", "Selenium", "Beautifulsoup"]
+    },
+    {
+      "title": "RS-485 communication",
+      "tag": "FREELANCE",
+      "subtitle": "Send and Receiving data",
+      "company": "Mabe de México",
+      "dates": "February 2021",
+      "description": "Communication to an injection machine through RS-485 protocol. Algorithm development for Injection Machine for read and write payloads. Successful construction of hexadecimal payloads.",
+      "technologies": ["Python", "pyserial", "RS-485", "Raspberrypi"]
+    }
+  ],
+  "skills": {
+    "frontend": [
+      { "name": "HTML/CSS", "level": 90 },
+      { "name": "Javascript", "level": 75 }
+    ],
+    "backend": [
+      { "name": "Python/Flask", "level": 90 },
+      { "name": "PHP", "level": 60 }
+    ],
+    "analytics": [
+      { "name": "R-project", "level": 70 },
+      { "name": "Python/ Pandas / numpy / Scipy", "level": 85 }
+    ],
+    "others": ["Docker", "MySQL", "PostgreSQL", "Git", "ORM", "D3/DC.js", "Plumber", "AWS", "Rpi / Arduino"],
+    "learning": ["React", "Flutter", "Tensor Flow", "LoRa", "Typescript", "vim", "node"]
+  },
+  "education": [
+    {
+      "degree": "Master in Industrial Engineering",
+      "school": "Technological Institute of Saltillo",
+      "dates": "2010 - 2012",
+      "note": "Thesis: \"Using ICA-SVM as a process monitoring in the automotive industry\""
+    },
+    {
+      "degree": "Mechatronics Engineering",
+      "school": "Technological Institute of Saltillo",
+      "dates": "2005 - 2009",
+      "note": null
+    }
+  ],
+  "languages": [
+    { "name": "Spanish", "level": "Native" },
+    { "name": "English", "level": "Professional" }
+  ],
+  "interests": ["Guitar", "Crossfit", "Cooking"],
+  "toyProjects": [
+    "LED Matrix",
+    "LoRA protocol",
+    "Telegram Bot",
+    "Twilio API",
+    "Webscraper",
+    "CMM checker using pyexe"
+  ]
+}

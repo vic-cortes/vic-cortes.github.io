@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Víctor Cortés — Currículum Vitae</title>
+  <meta name="description" content="Engineer / Developer — Currículum Vitae interactivo" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cv-container">
+    <header class="cv-header">
+      <img class="cv-photo" id="profile-photo" src="" alt="Foto de perfil" />
+      <div class="cv-header-name">
+        <h1 id="profile-name"></h1>
+        <p id="profile-title"></p>
+      </div>
+      <ul class="cv-contacts" id="profile-contacts"></ul>
+    </header>
+
+    <section class="cv-summary">
+      <h2 class="section-title">Carrer Summary</h2>
+      <p id="summary-text"></p>
+    </section>
+
+    <div class="main-content">
+      <div class="col-left">
+        <section>
+          <h2 class="section-title">Work Experience</h2>
+          <div id="experience-list"></div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Other Projects</h2>
+          <div class="projects-grid" id="other-projects-list"></div>
+        </section>
+      </div>
+
+      <div class="col-right">
+        <section>
+          <h2 class="section-title">Skills &amp; Tools</h2>
+          <div id="skills-list"></div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Education</h2>
+          <div id="education-list"></div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Language</h2>
+          <div id="languages-list"></div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Interests</h2>
+          <div class="tag-row" id="interests-list"></div>
+        </section>
+
+        <section>
+          <h2 class="section-title">Toy Projects</h2>
+          <ul class="toy-projects-list" id="toy-projects-list"></ul>
+        </section>
+      </div>
+    </div>
+
+    <footer class="cv-footer">
+      <span id="footer-note">Víctor Cortés — Currículum Vitae</span>
+      <a href="#" id="print-link" class="print-link">Descargar en PDF ⬇</a>
+    </footer>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
