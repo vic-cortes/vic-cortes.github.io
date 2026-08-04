@@ -17,8 +17,10 @@
       "company": "Unosquare",
       "project": null,
       "dates": "August 2022 - Current",
-      "description": "Development of new requirements for the HBSO platform. Fixes for issues and bugs.",
-      "achievements": [],
+      "description": "Consulting through Unosquare for Harvard Business School Online (HBSO), developing new requirements and fixing issues and bugs on their online learning platform.",
+      "achievements": [
+        "Delivered migrations, new features, and bug fixes for a Harvard Business School online platform used by students worldwide."
+      ],
       "technologies": ["Python", "MySQL", "Vue", "Docker", "Django"]
     },
     {
@@ -27,10 +29,10 @@
       "company": "99 minutos",
       "project": null,
       "dates": "March 2022 - July 2022",
-      "description": "Development of integrations between the client and the 99 minutos platform. Integrations include:",
+      "description": "Built around 5 client integrations for the 99 minutos delivery platform, using serverless architectures (AWS Lambda, Serverless Framework) across Python and Laravel.",
       "achievements": [
         "Placed orders through email and file (typically xlsx), using Laravel Vapor",
-        "Matched status codes between 99 minutos and the client for webhooks"
+        "Matched status codes between 99 minutos and client systems for webhook notifications"
       ],
       "technologies": ["Python", "AWS/Lambda", "Laravel", "Cloud run", "Serverless"]
     },
@@ -40,7 +42,7 @@
       "company": "CUVITEK / Audi de México",
       "project": null,
       "dates": "July 2021 - March 2022",
-      "description": "Development of an in-house SaaS platform using AWS microservices. Suppliers can validate files in order to continue their logistics process.",
+      "description": "Development of an in-house SaaS platform using AWS microservices for Audi de México's logistics operation. Major suppliers, including DHL among the three largest, validate files through the platform in order to continue their logistics process.",
       "achievements": [],
       "technologies": ["Python", "Lambda", "SQS", "DynamoDB", "Amplify"]
     },
@@ -51,10 +53,11 @@
       "company": "Byprice",
       "project": null,
       "dates": "July 2021 - December 2021",
-      "description": "Web scraper development and maintenance for retail companies. Development of RESTful APIs.",
+      "description": "Web scraper development and maintenance for around 10 major retailers (including Soriana and Benavides), focused on medications, plus a RESTful API backend for the Byprice platform.",
       "achievements": [
-        "Web crawler for retail pages.",
-        "New backend service for the Byprice platform."
+        "Web crawlers extracting pricing and product data (e.g. medication details) from major retail pages.",
+        "New backend service powering Byprice's price-comparison model, surfacing better prices than competing retailers.",
+        "Orders routed to local shipping carriers to keep delivery costs low."
       ],
       "technologies": ["Python", "GCP", "Docker", "Cloud run"]
     },
@@ -67,6 +70,7 @@
       "dates": "2018 - 2021",
       "description": "Audit platform development for \"Secretaría del Trabajo\" norms. Auditors can audit a specific area from their device (tablet). Managers know the progress of the audit and the area in real time. If necessary, managers have a dashboard with interactive visualizations, and a report can be exported to PDF.",
       "achievements": [
+        "Made audits faster and more agile, with information available immediately and organized evidence.",
         "Managers and auditors know the progress in real time.",
         "Automated PDF reports.",
         "History record for each audit.",
@@ -85,8 +89,10 @@
       "company": "Delmar Technology group",
       "project": null,
       "dates": "August 2018 - January 2019",
-      "description": "Support and development for a backend API. Main activities: debugging and development.",
-      "achievements": [],
+      "description": "Support and development for a Python 3.7 backend API, consulting through Delmar for the Canadian company Payfare. Main activities: debugging and small feature changes (e.g. timezone handling).",
+      "achievements": [
+        "Gained hands-on experience with Docker and microservices architecture early in my career."
+      ],
       "technologies": ["Python/Flask", "Docker", "MySQL", "AWS"]
     },
     {
@@ -96,8 +102,10 @@
       "company": "Altos Hornos de México",
       "project": null,
       "dates": "August 2015 - August 2016",
-      "description": "Development of a statistical model for product classification using process data. The model can \"detect\" defects within the product from input process data.",
-      "achievements": [],
+      "description": "Development of a statistical model (SVM) for product classification using process data, detecting defects within the product from input process data.",
+      "achievements": [
+        "Reached ~85% confidence in experimental testing (the model did not reach production due to administrative reasons)."
+      ],
       "technologies": ["Python/Flask/ETL", "R-project", "SVM", "XLSX", "AWS"]
     }
   ],
@@ -108,7 +116,7 @@
       "subtitle": "Data scraping for social events pages",
       "company": "Private Agency",
       "dates": "September 2020",
-      "description": "Data scraped from public event HTML pages from Monterrey, Nuevo León. Some of the data retrieved: location, date, price, event URL, among others. Some pages required Selenium, others just the requests library. All pages were parsed with the BeautifulSoup library.",
+      "description": "Consulting project: data scraped from public event HTML pages from Monterrey, Nuevo León, so the client could run their own promotions and have their site act as an events proxy/aggregator. Some of the data retrieved: location, date, price, event URL, among others. Some pages required Selenium, others just the requests library. All pages were parsed with the BeautifulSoup library.",
       "technologies": ["Python", "requests", "Selenium", "BeautifulSoup"]
     },
     {
