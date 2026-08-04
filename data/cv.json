@@ -9,7 +9,7 @@
       { "type": "phone", "label": "+52(844)160-1711", "href": "tel:+528441601711" }
     ]
   },
-  "summary": "As an entrepreneur discipline is the best skill to acquire. Working as an Engineer, data analyst, backend and fullstack developer I've realized there's only one constant in the way and is commitment and self learning.",
+  "summary": "As an entrepreneur, discipline is the best skill to acquire. Working as an engineer, data analyst, and backend/fullstack developer, I've realized there's only one constant along the way: commitment and self-learning.",
   "experience": [
     {
       "role": "Sr Python Developer",
@@ -17,7 +17,7 @@
       "company": "Unosquare",
       "project": null,
       "dates": "August 2022 - Current",
-      "description": "Development for new requirements in HBSO platform. Fix for issues and bugs.",
+      "description": "Development of new requirements for the HBSO platform. Fixes for issues and bugs.",
       "achievements": [],
       "technologies": ["Python", "MySQL", "Vue", "Docker", "Django"]
     },
@@ -27,10 +27,10 @@
       "company": "99 minutos",
       "project": null,
       "dates": "March 2022 - July 2022",
-      "description": "Development for integrations among client and 99 minutos platform. Integrations include:",
+      "description": "Development of integrations between the client and the 99 minutos platform. Integrations include:",
       "achievements": [
-        "Place Orders through email and file (typically xlsx file). Using Laravel Vapor",
-        "Match status codes for 99 and client for webhook"
+        "Placed orders through email and file (typically xlsx), using Laravel Vapor",
+        "Matched status codes between 99 minutos and the client for webhooks"
       ],
       "technologies": ["Python", "AWS/Lambda", "Laravel", "Cloud run", "Serverless"]
     },
@@ -40,7 +40,7 @@
       "company": "CUVITEK / Audi de México",
       "project": null,
       "dates": "July 2021 - March 2022",
-      "description": "Development for a SaaS inhouse platform using AWS Microservices. Suppliers can validate files in order to continue their logistic process.",
+      "description": "Development of an in-house SaaS platform using AWS microservices. Suppliers can validate files in order to continue their logistics process.",
       "achievements": [],
       "technologies": ["Python", "Lambda", "SQS", "DynamoDB", "Amplify"]
     },
@@ -51,10 +51,10 @@
       "company": "Byprice",
       "project": null,
       "dates": "July 2021 - December 2021",
-      "description": "Web scraper development and maintenance for retail companies. Development RESTful APIs.",
+      "description": "Web scraper development and maintenance for retail companies. Development of RESTful APIs.",
       "achievements": [
-        "Web Crawler for retail pages.",
-        "New backend service for byprice platform."
+        "Web crawler for retail pages.",
+        "New backend service for the Byprice platform."
       ],
       "technologies": ["Python", "GCP", "Docker", "Cloud run"]
     },
@@ -65,17 +65,17 @@
       "company": "Altos Hornos de México",
       "project": null,
       "dates": "2018 - 2021",
-      "description": "Audit platform development for \"Secretaria del trabajo\" Norms. Description: Auditors can audit an specific area from their device (tablet). The managers know the progress of the audit and the area. If necessary, managers have a dashboard with interactive visualizations. If necessary a report can be export to PDF.",
+      "description": "Audit platform development for \"Secretaría del Trabajo\" norms. Auditors can audit a specific area from their device (tablet). Managers know the progress of the audit and the area in real time. If necessary, managers have a dashboard with interactive visualizations, and a report can be exported to PDF.",
       "achievements": [
-        "Manager and auditors know the progress on real time.",
+        "Managers and auditors know the progress in real time.",
         "Automated PDF reports.",
         "History record for each audit.",
-        "Remove of the paper audits."
+        "Removal of paper audits."
       ],
-      "technologies": ["Python / Flask / ETL", "Docker", "R", "HTML/CSS", "Javascript", "MySQL", "Mongo", "AWS"],
+      "technologies": ["Python / Flask / ETL", "Docker", "R", "HTML/CSS", "JavaScript", "MySQL", "Mongo", "AWS"],
       "subproject": {
-        "title": "CPK/PPK real time Dashboard",
-        "description": "Development of a hot rolling Process data visualization. Description: Raw data is retrieve from excel files, then is process the data and computed the CPK and PPK. All the information is stored in NoSQL (Mongodb) & SQL (MySQL). Interactive data visualization is plotted with D3.js, reports can be export as PDF."
+        "title": "CPK/PPK Real-Time Dashboard",
+        "description": "Development of a hot rolling process data visualization. Raw data is retrieved from Excel files, then processed to compute the CPK and PPK. All the information is stored in NoSQL (MongoDB) and SQL (MySQL). Interactive data visualization is plotted with D3.js, and reports can be exported as PDF."
       }
     },
     {
@@ -85,7 +85,7 @@
       "company": "Delmar Technology group",
       "project": null,
       "dates": "August 2018 - January 2019",
-      "description": "Support and development for backend API. Main activities: Debugging and development",
+      "description": "Support and development for a backend API. Main activities: debugging and development.",
       "achievements": [],
       "technologies": ["Python/Flask", "Docker", "MySQL", "AWS"]
     },
@@ -96,9 +96,9 @@
       "company": "Altos Hornos de México",
       "project": null,
       "dates": "August 2015 - August 2016",
-      "description": "Development for a statistical model for product classification with process data. Model can \"detect\" defects within the product with input process data.",
+      "description": "Development of a statistical model for product classification using process data. The model can \"detect\" defects within the product from input process data.",
       "achievements": [],
-      "technologies": ["Python/Flask / ETL", "R-project", "SVM", "XLSX", "AWS"]
+      "technologies": ["Python/Flask/ETL", "R-project", "SVM", "XLSX", "AWS"]
     }
   ],
   "otherProjects": [
@@ -108,23 +108,23 @@
       "subtitle": "Data scraping for social events pages",
       "company": "Private Agency",
       "dates": "September 2020",
-      "description": "Data scraped from public events html-pages from Monterrey Nuevo León. Some data retrieved were: Location, date, price, event url, among others. Some pages needed to use Selenium and other one with request. All pages were parse with Beautifulsoup library.",
-      "technologies": ["Python", "requests", "Selenium", "Beautifulsoup"]
+      "description": "Data scraped from public event HTML pages from Monterrey, Nuevo León. Some of the data retrieved: location, date, price, event URL, among others. Some pages required Selenium, others just the requests library. All pages were parsed with the BeautifulSoup library.",
+      "technologies": ["Python", "requests", "Selenium", "BeautifulSoup"]
     },
     {
       "title": "RS-485 communication",
       "tag": "FREELANCE",
-      "subtitle": "Send and Receiving data",
+      "subtitle": "Sending and receiving data",
       "company": "Mabe de México",
       "dates": "February 2021",
-      "description": "Communication to an injection machine through RS-485 protocol. Algorithm development for Injection Machine for read and write payloads. Successful construction of hexadecimal payloads.",
-      "technologies": ["Python", "pyserial", "RS-485", "Raspberrypi"]
+      "description": "Communication with an injection machine through the RS-485 protocol. Algorithm development for the injection machine to read and write payloads. Successful construction of hexadecimal payloads.",
+      "technologies": ["Python", "pyserial", "RS-485", "Raspberry Pi"]
     }
   ],
   "skills": {
     "frontend": [
       { "name": "HTML/CSS", "level": 90 },
-      { "name": "Javascript", "level": 75 }
+      { "name": "JavaScript", "level": 75 }
     ],
     "backend": [
       { "name": "Python/Flask", "level": 90 },
@@ -132,17 +132,17 @@
     ],
     "analytics": [
       { "name": "R-project", "level": 70 },
-      { "name": "Python/ Pandas / numpy / Scipy", "level": 85 }
+      { "name": "Python / Pandas / NumPy / SciPy", "level": 85 }
     ],
-    "others": ["Docker", "MySQL", "PostgreSQL", "Git", "ORM", "D3/DC.js", "Plumber", "AWS", "Rpi / Arduino"],
-    "learning": ["React", "Flutter", "Tensor Flow", "LoRa", "Typescript", "vim", "node"]
+    "others": ["Docker", "MySQL", "PostgreSQL", "Git", "ORM", "D3/DC.js", "Plumber", "AWS", "Raspberry Pi / Arduino"],
+    "learning": ["React", "Flutter", "TensorFlow", "LoRa", "TypeScript", "Vim", "Node"]
   },
   "education": [
     {
       "degree": "Master in Industrial Engineering",
       "school": "Technological Institute of Saltillo",
       "dates": "2010 - 2012",
-      "note": "Thesis: \"Using ICA-SVM as a process monitoring in the automotive industry\""
+      "note": "Thesis: \"Using ICA-SVM for process monitoring in the automotive industry\""
     },
     {
       "degree": "Mechatronics Engineering",
@@ -161,7 +161,7 @@
     "LoRA protocol",
     "Telegram Bot",
     "Twilio API",
-    "Webscraper",
+    "Web scraper",
     "CMM checker using pyexe"
   ]
 }
