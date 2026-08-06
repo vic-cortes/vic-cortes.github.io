@@ -1,20 +1,23 @@
 {
   "profile": {
     "name": "Víctor Cortés",
-    "title": "Engineer / Developer",
+    "title": "Sr Python / Backend Developer",
+    "availability": "Open to 100% Remote / International Roles (US & Canada)",
+    "location": "Cd. Acuña, Coahuila, México — CST (UTC-6)",
     "photo": "assets/photo-placeholder.svg",
     "contacts": [
       { "type": "linkedin", "label": "/victorcortesdatum", "href": "https://linkedin.com/in/victorcortesdatum" },
+      { "type": "github", "label": "/vic-cortes", "href": "https://github.com/vic-cortes" },
       { "type": "email", "label": "vmcortesf@gmail.com", "href": "mailto:vmcortesf@gmail.com" },
       { "type": "phone", "label": "+52(844)160-1711", "href": "tel:+528441601711" }
     ]
   },
-  "summary": "As an entrepreneur, discipline is the best skill to acquire. Working as an engineer, data analyst, and backend/fullstack developer, I've realized there's only one constant along the way: commitment and self-learning.",
+  "summary": "Senior Backend/Fullstack Developer with 10+ years of experience across Python, data analysis, and cloud platforms (AWS, GCP). Proven track record delivering for distributed, remote-first teams and international clients (Harvard Business School Online, Payfare) through disciplined self-management, asynchronous communication, and continuous self-learning.",
   "experience": [
     {
       "role": "Sr Python Developer",
       "tag": "Fullstack",
-      "company": "Unosquare",
+      "company": "Unosquare (Remote, client: Harvard Business School Online — USA)",
       "project": null,
       "dates": "August 2022 - Current",
       "description": "Consulting through Unosquare for Harvard Business School Online (HBSO), developing new requirements and fixing issues and bugs on their online learning platform.",
@@ -26,7 +29,7 @@
     {
       "role": "Software Engineer",
       "tag": "Integrations",
-      "company": "99 minutos",
+      "company": "99 minutos (Remote, México)",
       "project": null,
       "dates": "March 2022 - July 2022",
       "description": "Built around 5 client integrations for the 99 minutos delivery platform, using serverless architectures (AWS Lambda, Serverless Framework) across Python and Laravel.",
@@ -39,7 +42,7 @@
     {
       "role": "Backend developer",
       "tag": "Cloud Platform",
-      "company": "CUVITEK / Audi de México",
+      "company": "CUVITEK / Audi de México (Remote, México)",
       "project": null,
       "dates": "July 2021 - March 2022",
       "description": "Development of an in-house SaaS platform using AWS microservices for Audi de México's logistics operation. Major suppliers, including DHL among the three largest, validate files through the platform in order to continue their logistics process.",
@@ -50,7 +53,7 @@
       "role": "Backend Developer",
       "tag": "FREELANCE",
       "subtag": "Web scraping and backend developer",
-      "company": "Byprice",
+      "company": "Byprice (Remote, México)",
       "project": null,
       "dates": "July 2021 - December 2021",
       "description": "Web scraper development and maintenance for around 10 major retailers (including Soriana and Benavides), focused on medications, plus a RESTful API backend for the Byprice platform.",
@@ -65,7 +68,7 @@
       "role": "Full Stack developer",
       "tag": "FREELANCE",
       "subtag": "Audit Platform",
-      "company": "Altos Hornos de México",
+      "company": "Altos Hornos de México (On-site/Remote hybrid, México)",
       "project": null,
       "dates": "2018 - 2021",
       "description": "Audit platform development for \"Secretaría del Trabajo\" norms. Auditors can audit a specific area from their device (tablet). Managers know the progress of the audit and the area in real time. If necessary, managers have a dashboard with interactive visualizations, and a report can be exported to PDF.",
@@ -86,7 +89,7 @@
       "role": "Backend Developer",
       "tag": "FREELANCE",
       "subtag": "Micro services Backend",
-      "company": "Delmar Technology group",
+      "company": "Delmar Technology group (Remote, client: Payfare — Canada)",
       "project": null,
       "dates": "August 2018 - January 2019",
       "description": "Support and development for a Python 3.7 backend API, consulting through Delmar for the Canadian company Payfare. Main activities: debugging and small feature changes (e.g. timezone handling).",
@@ -99,7 +102,7 @@
       "role": "Data Analyst",
       "tag": "FREELANCE",
       "subtag": "Product Classification",
-      "company": "Altos Hornos de México",
+      "company": "Altos Hornos de México (On-site, México)",
       "project": null,
       "dates": "August 2015 - August 2016",
       "description": "Development of a statistical model (SVM) for product classification using process data, detecting defects within the product from input process data.",
@@ -143,6 +146,7 @@
       { "name": "Python / Pandas / NumPy / SciPy", "level": 85 }
     ],
     "others": ["Docker", "MySQL", "PostgreSQL", "Git", "ORM", "D3/DC.js", "Plumber", "AWS", "Raspberry Pi / Arduino"],
+    "remoteTools": ["Slack", "Jira", "Confluence", "Notion", "Zoom", "Git"],
     "learning": ["React", "Flutter", "TensorFlow", "LoRa", "TypeScript", "Vim", "Node"]
   },
   "education": [
@@ -161,7 +165,7 @@
   ],
   "languages": [
     { "name": "Spanish", "level": "Native" },
-    { "name": "English", "level": "Professional" }
+    { "name": "English", "level": "C1 - Professional Working Proficiency" }
   ],
   "interests": ["Guitar", "Crossfit", "Cooking"],
   "toyProjects": [

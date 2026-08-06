@@ -1,5 +1,6 @@
 const CONTACT_ICONS = {
   linkedin: "in",
+  github: "GH",
   email: "✉",
   phone: "☎",
 };
@@ -15,6 +16,13 @@ function renderProfile(profile) {
   document.getElementById("profile-photo").src = profile.photo;
   document.getElementById("profile-name").textContent = profile.name;
   document.getElementById("profile-title").textContent = profile.title;
+
+  if (profile.availability) {
+    document.getElementById("profile-availability").textContent = profile.availability;
+  }
+  if (profile.location) {
+    document.getElementById("profile-location").textContent = profile.location;
+  }
 
   const list = document.getElementById("profile-contacts");
   profile.contacts.forEach((contact) => {
@@ -151,6 +159,9 @@ function renderSkills(skills) {
   renderSkillGroup(container, "Backend", skills.backend);
   renderSkillGroup(container, "Analytics", skills.analytics);
   renderTagGroup(container, "Others", skills.others);
+  if (skills.remoteTools && skills.remoteTools.length) {
+    renderTagGroup(container, "Remote Collaboration Tools", skills.remoteTools);
+  }
   renderTagGroup(container, "Learning", skills.learning);
 }
 
