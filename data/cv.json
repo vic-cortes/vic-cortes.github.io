@@ -133,19 +133,16 @@
     }
   ],
   "skills": {
-    "frontend": [
-      { "name": "HTML/CSS", "level": 90 },
-      { "name": "JavaScript", "level": 75 }
+    "core": [
+      { "name": "Python (Flask / Django / FastAPI)", "level": 90 },
+      { "name": "AWS / Cloud (Lambda, SQS, DynamoDB, Amplify)", "level": 85 },
+      { "name": "Data & ETL (Pandas / NumPy / SciPy)", "level": 85 },
+      { "name": "Javascript / Typescript", "level": 80 }
     ],
-    "backend": [
-      { "name": "Python/Flask", "level": 90 },
-      { "name": "PHP", "level": 60 }
-    ],
-    "analytics": [
-      { "name": "R-project", "level": 70 },
-      { "name": "Python / Pandas / NumPy / SciPy", "level": 85 }
-    ],
-    "others": ["Docker", "MySQL", "PostgreSQL", "Git", "ORM", "D3/DC.js", "Plumber", "AWS", "Raspberry Pi / Arduino"],
+    "databases": ["MySQL", "PostgreSQL", "MongoDB", "DynamoDB"],
+    "devopsTools": ["Docker", "Git", "ORM", "Serverless Framework"],
+    "webBasics": ["HTML/CSS", "JavaScript", "PHP"],
+    "others": ["R-project", "D3/DC.js", "Plumber", "Raspberry Pi / Arduino"],
     "remoteTools": ["Slack", "Jira", "Confluence", "Notion", "Zoom", "Git"],
     "learning": ["React", "Flutter", "TensorFlow", "LoRa", "TypeScript", "Vim", "Node"]
   },

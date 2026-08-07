@@ -155,9 +155,10 @@ function renderTagGroup(container, title, tags) {
 
 function renderSkills(skills) {
   const container = document.getElementById("skills-list");
-  renderSkillGroup(container, "Frontend", skills.frontend);
-  renderSkillGroup(container, "Backend", skills.backend);
-  renderSkillGroup(container, "Analytics", skills.analytics);
+  renderSkillGroup(container, "Core Stack", skills.core);
+  renderTagGroup(container, "Databases", skills.databases);
+  renderTagGroup(container, "DevOps & Tools", skills.devopsTools);
+  renderTagGroup(container, "Web Basics", skills.webBasics);
   renderTagGroup(container, "Others", skills.others);
   if (skills.remoteTools && skills.remoteTools.length) {
     renderTagGroup(container, "Remote Collaboration Tools", skills.remoteTools);
