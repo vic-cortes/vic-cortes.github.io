@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Víctor Cortés — Currículum Vitae</title>
-  <meta name="description" content="Engineer / Developer — Currículum Vitae interactivo" />
+  <title>Víctor Cortés — Curriculum Vitae</title>
+  <meta name="description" content="Engineer / Developer — Interactive Curriculum Vitae" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <div class="cv-container">
     <header class="cv-header">
-      <img class="cv-photo" id="profile-photo" src="" alt="Foto de perfil" />
+      <img class="cv-photo" id="profile-photo" src="" alt="Profile photo" />
       <div class="cv-header-name">
         <h1 id="profile-name"></h1>
         <p id="profile-title"></p>
@@ -21,7 +21,7 @@
     </header>
 
     <section class="cv-summary">
-      <h2 class="section-title">Carrer Summary</h2>
+      <h2 class="section-title">Career Summary</h2>
       <p id="summary-text"></p>
     </section>
 
@@ -67,11 +67,16 @@
     </div>
 
     <footer class="cv-footer">
-      <span id="footer-note">Víctor Cortés — Currículum Vitae</span>
-      <a href="#" id="print-link" class="print-link">Descargar en PDF ⬇</a>
+      <span id="footer-note">Víctor Cortés — Curriculum Vitae</span>
+      <div class="footer-links">
+        <a href="#" id="print-link" class="print-link">Download as PDF ⬇</a>
+        <a href="#" id="docx-link" class="print-link">Download as Word ⬇</a>
+      </div>
     </footer>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js"></script>
+  <script src="js/docx-export.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

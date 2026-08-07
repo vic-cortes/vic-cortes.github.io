@@ -413,6 +413,11 @@ body {
   color: var(--color-muted);
 }
 
+.footer-links {
+  display: flex;
+  gap: 16px;
+}
+
 .print-link {
   font-size: 11px;
   color: var(--color-dark);

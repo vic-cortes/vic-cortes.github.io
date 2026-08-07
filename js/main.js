@@ -232,10 +232,11 @@ async function loadCV() {
     renderInterests(data.interests);
     renderToyProjects(data.toyProjects);
     setupPrintLink();
+    setupDocxLink(data);
   } catch (error) {
     console.error(error);
     document.querySelector(".cv-container").innerHTML =
-      '<p style="padding:30px;color:#b91c1c;">No se pudo cargar el CV. Verifica que data/cv.json exista y que estés sirviendo el sitio desde un servidor local (no file://).</p>';
+      '<p style="padding:30px;color:#b91c1c;">Could not load the CV. Make sure data/cv.json exists and that you are serving the site from a local server (not file://).</p>';
   }
 }
 
