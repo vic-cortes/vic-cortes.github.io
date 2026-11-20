@@ -271,7 +271,7 @@ body {
 
 .subproject-description {
   font-size: 13px;
-  margin: 0;
+  margin: 0 0 6px;
 }
 
 /* Other projects */
@@ -285,6 +285,10 @@ body {
 .project-block {
   border-left: 2px solid var(--bar-bg);
   padding-left: 10px;
+}
+
+.project-block:only-child {
+  grid-column: 1 / -1;
 }
 
 .project-block .experience-role {
@@ -314,30 +318,11 @@ body {
   letter-spacing: 0.4px;
 }
 
-.skill-item {
-  margin-bottom: 10px;
-}
-
-.skill-item:last-child {
-  margin-bottom: 0;
-}
-
-.skill-name {
-  font-size: 13px;
-  margin-bottom: 4px;
-}
-
-.skill-bar-bg {
-  background: var(--bar-bg);
-  height: 9px;
-  border-radius: 5px;
-  overflow: hidden;
-}
-
-.skill-bar-fill {
-  background: var(--color-dark);
-  height: 100%;
-  border-radius: 5px;
+.skill-tag {
+  text-transform: none;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0;
 }
 
 /* Education */
@@ -377,12 +362,14 @@ body {
 .language-item {
   display: flex;
   justify-content: space-between;
+  gap: 12px;
   font-size: 13px;
   margin-bottom: 6px;
 }
 
 .language-level {
   color: var(--color-muted);
+  text-align: right;
 }
 
 /* Toy projects */
@@ -457,7 +444,15 @@ body {
 
 /* Print */
 
+.print-only {
+  display: none;
+}
+
 @media print {
+  .print-only {
+    display: list-item;
+  }
+
   body {
     background-color: #ffffff;
     color: #000000;

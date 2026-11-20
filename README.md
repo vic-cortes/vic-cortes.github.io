@@ -28,6 +28,17 @@ To change any resume data (experience, skills, education, projects, etc.), edit 
 
 To change how a section is displayed, edit the corresponding `render*` function in `js/main.js`.
 
-## Exporting to PDF
+## Downloadable PDF / Word
 
-The "Descargar en PDF" button in the footer uses the browser's `window.print()` — no PDF generation library is involved.
+The footer links point to static files in `assets/`. Regenerate them after editing `data/cv.json` so the site and the downloads stay in sync:
+
+```bash
+# Word: generated from data/cv.json with the docx library
+npm install --no-save --no-package-lock docx@8.5.0
+node scripts/build-docx.js
+
+# PDF: print the served page with headless Chrome (server must be running)
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+  --no-pdf-header-footer --virtual-time-budget=5000 \
+  --print-to-pdf=assets/CV_Victor_Cortes.pdf http://localhost:8765/
+```

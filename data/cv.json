@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Víctor Cortés",
-    "title": "Sr Python / Backend Developer",
+    "title": "Senior Backend / Full-Stack Engineer · Python · AI Engineering",
     "availability": "Open to 100% Remote / International Roles (US & Canada)",
     "location": "Cd. Acuña, Coahuila, México — CST (UTC-6)",
     "photo": "assets/profile-photo.jpeg",
@@ -9,168 +9,184 @@
       { "type": "linkedin", "label": "/victorcortesdatum", "href": "https://linkedin.com/in/victorcortesdatum" },
       { "type": "github", "label": "/vic-cortes", "href": "https://github.com/vic-cortes" },
       { "type": "email", "label": "vmcortesf@gmail.com", "href": "mailto:vmcortesf@gmail.com" },
-      { "type": "phone", "label": "+52(844)160-1711", "href": "tel:+528441601711" }
+      { "type": "phone", "label": "+52 (844) 160-1711", "href": "tel:+528441601711", "printOnly": true }
     ]
   },
-  "summary": "Senior Backend/Fullstack Developer with 10+ years of experience across Python, data analysis, and cloud platforms (AWS, GCP). Proven track record delivering for distributed, remote-first teams and international clients (Harvard Business School Online, Payfare) through disciplined self-management, asynchronous communication, and continuous self-learning.",
+  "summary": "Senior Backend and Full-Stack Engineer with over 10 years of experience in backend development, data analytics, and cloud infrastructure. Proficient in Python (FastAPI, Django, Flask), AWS, Azure, and modern web technologies, with hands-on experience building LLM-based workflows with the LangChain ecosystem. Background in industrial engineering and quality, with a track record of delivering scalable, data-driven solutions across industrial, logistics, and SaaS domains for distributed, remote-first teams and international clients such as Harvard Business School Online and Payfare.",
   "experience": [
     {
-      "role": "Sr Python Developer",
-      "tag": "Fullstack",
-      "company": "Unosquare (Remote, client: Harvard Business School Online — USA)",
-      "project": null,
-      "dates": "August 2022 - Current",
-      "description": "Consulting through Unosquare for Harvard Business School Online (HBSO), developing new requirements and fixing issues and bugs on their online learning platform.",
-      "achievements": [
-        "Delivered migrations, new features, and bug fixes for a Harvard Business School online platform used by students worldwide."
+      "role": "Fullstack Engineer – Intermediate AI Engineer",
+      "company": "Unosquare — Harvard Business School Online",
+      "subtag": "Remote (client: HBSO, USA)",
+      "dates": "Aug 2022 – Jun 2026",
+      "sections": [
+        {
+          "title": "RBA Reporting API (Python/FastAPI, Azure)",
+          "items": [
+            "Built a machine-to-machine REST API in Python/FastAPI with 10 reporting endpoints backed by PostgreSQL.",
+            "Implemented authentication with hashed API keys and Microsoft Entra ID (OAuth 2.0 Client Credentials).",
+            "Integrated and validated client-delivered SQL: reviewed each delivery, fixed defects and agreed changes with the client's team.",
+            "Provisioned Azure infrastructure with Terraform: Container Apps, Front Door, Key Vault, Managed Identity and PostgreSQL Flexible Server.",
+            "Set up CI/CD with GitHub Actions and Docker: tests, SQL linting and automated UAT deployment.",
+            "Wrote automated tests with pytest (300+ tests), using the client's real data as fixtures and verifying that the tests catch regressions.",
+            "Diagnosed and fixed performance bottlenecks in authentication and the database.",
+            "Supported the UAT environment: database schema validation, analysis of production incidents and technical documentation."
+          ]
+        },
+        {
+          "title": "HBSO SaaS Platform",
+          "paragraphs": [
+            "Developed new features and resolved defects for the HBSO SaaS platform, contributing to the maintenance and optimization of backend services using Python and Django. Worked within an Agile environment alongside cross-functional international teams to support ongoing platform improvements and delivery.",
+            "Actively involved in AI-driven development: built and integrated intelligent workflows and agents using the LangChain ecosystem (LangChain, LangGraph, LangSmith), incorporating orchestration, tracing, and observability for LLM-based applications. Developed interactive dashboards and internal tools using Streamlit. Applied Spec-Driven Development (SDD) to define precise specifications that guide LLMs toward reliable, production-ready code, and leveraged AI-assisted development tools including Claude Code, Codex CLI, and GitHub Copilot. Automated complex workflows with N8N.",
+            "Refactored legacy modules to reduce technical debt and improve performance by approximately 30%. Collaborated with QA and DevOps teams on CI/CD pipelines and contributed to API documentation and onboarding materials."
+          ]
+        }
       ],
-      "technologies": ["Python", "MySQL", "Vue", "Docker", "Django"]
+      "technologies": ["Python", "FastAPI", "Django", "SQLAlchemy/asyncpg", "PostgreSQL", "Vue", "Azure", "Terraform", "Docker", "GitHub Actions", "pytest", "LangChain", "LangGraph", "LangSmith", "N8N", "Streamlit"]
     },
     {
-      "role": "Software Engineer",
-      "tag": "Integrations",
-      "company": "99 minutos (Remote, México)",
-      "project": null,
-      "dates": "March 2022 - July 2022",
-      "description": "Built around 5 client integrations for the 99 minutos delivery platform, using serverless architectures (AWS Lambda, Serverless Framework) across Python and Laravel.",
+      "role": "Software Engineer – Integrations",
+      "company": "99 Minutos — Platform Integrations",
+      "subtag": "Remote, México",
+      "dates": "Mar 2022 – Jul 2022",
+      "description": "Designed and implemented around five integrations between client systems and the 99 Minutos logistics platform, including automated order processing through email and XLSX file ingestion. Built serverless solutions using Laravel Vapor, the Serverless Framework, and AWS Lambda.",
       "achievements": [
-        "Placed orders through email and file (typically xlsx), using Laravel Vapor",
-        "Matched status codes between 99 minutos and client systems for webhook notifications"
+        "Automated XLSX-to-order processing to eliminate manual data entry and reduce processing time.",
+        "Developed webhook integrations to synchronize status codes between client systems and the 99 Minutos platform.",
+        "Deployed and managed serverless functions on AWS Lambda to improve scalability and optimize infrastructure usage."
       ],
-      "technologies": ["Python", "AWS/Lambda", "Laravel", "Cloud run", "Serverless"]
+      "technologies": ["Python", "Laravel Vapor", "AWS Lambda", "Serverless Framework", "Webhooks", "XLSX Processing"]
     },
     {
-      "role": "Backend developer",
-      "tag": "Cloud Platform",
-      "company": "CUVITEK / Audi de México (Remote, México)",
-      "project": null,
-      "dates": "July 2021 - March 2022",
-      "description": "Development of an in-house SaaS platform using AWS microservices for Audi de México's logistics operation. Major suppliers, including DHL among the three largest, validate files through the platform in order to continue their logistics process.",
-      "achievements": [],
-      "technologies": ["Python", "Lambda", "SQS", "DynamoDB", "Amplify"]
+      "role": "Backend Developer – Cloud Platform",
+      "company": "CUVITEK / Audi de México — Supplier Payments SaaS",
+      "subtag": "Remote, México",
+      "dates": "Jul 2021 – Dec 2021",
+      "description": "Built a cloud-based SaaS platform for supplier file validation as part of the JIT Payment Key Automation project for Audi de México's logistics operation. Major suppliers, including DHL, validate their files through the platform to continue their logistics process.",
+      "achievements": [
+        "Implemented a fully serverless architecture using AWS Lambda, SQS, DynamoDB, and Amplify.",
+        "Enabled suppliers to self-validate logistics files, reducing manual review effort by over 60%.",
+        "Integrated AWS Amplify to deliver a responsive frontend aligned with platform requirements."
+      ],
+      "technologies": ["Python", "AWS Lambda", "SQS", "DynamoDB", "Amplify", "Serverless"]
+    },
+    {
+      "role": "Backend Developer & Web Scraping Engineer",
+      "company": "Byprice — Backend & Web Scraping",
+      "subtag": "Remote, México",
+      "dates": "Jan 2021 – Jun 2021",
+      "description": "Designed, developed, and maintained web scraping infrastructure for around 10 major retailers (including Soriana and Benavides), extracting and normalizing product and pricing data at scale, and built RESTful APIs exposing the data to the platform.",
+      "achievements": [
+        "Engineered a multi-target crawler for dynamic and static retail pages, resilient to layout changes and anti-bot measures.",
+        "Developed a backend microservice on GCP (Docker, Cloud Run) powering Byprice's price-comparison model."
+      ],
+      "technologies": ["Python", "Django", "Flask", "Requests", "Selenium", "BeautifulSoup", "REST APIs", "Docker", "Cloud Run", "GCP"]
+    },
+    {
+      "role": "Co-Founder & Data Analytics Consultant",
+      "company": "Datum Analytics — Industrial Data & IoT Solutions",
+      "subtag": "México",
+      "dates": "2015 – 2020",
+      "description": "Co-founded a data analytics consultancy offering statistical quality analysis to manufacturing companies, extending traditional Minitab-based studies with multivariate statistics and machine learning.",
+      "sections": [
+        {
+          "title": "Altos Hornos de México (AHMSA)",
+          "items": [
+            "<strong>Product Classification (2015 – 2016):</strong> developed an SVM model to classify product and detect defects from process data, reaching ~85% accuracy in experimental testing.",
+            "<strong>Cp/Cpk/Pp/Ppk Dashboard:</strong> built ETL pipelines in R and Python to clean and consolidate more than 200,000 Excel files of hot rolling mill data and computed the corresponding capability analyses. Delivered interactive dashboards with vanilla JavaScript, D3.js, and dc.js on a Dockerized multi-container architecture (R container for analytics, Python/Flask service for the API and MySQL/MongoDB access), deployed on the client's isolated on-premise server with PDF report export.",
+            "<strong>Audit Platform (2018 – 2020):</strong> built a platform for audits under Secretaría del Trabajo norms. Auditors audit areas from tablets while managers follow progress in real time through interactive dashboards. Eliminated paper audits, automated PDF reports, and kept a history record for every audit."
+          ]
+        },
+        {
+          "title": "Other client projects (2019 – 2020)",
+          "items": [
+            "<strong>Nemak:</strong> Python ETL tool that parsed coordinate measuring machine (CMM) output files and loaded the measurements into Microsoft SQL Server, packaged with PyInstaller as a standalone Windows executable configured through environment variables because Python could not be installed on the client's machines.",
+            "<strong>Mabe:</strong> pilot that established RS-485 serial communication with a legacy Milacron plastic injection molding machine, using a Raspberry Pi, PySerial, and a custom library built from the manufacturer's manual to construct hexadecimal command payloads and parse responses.",
+            "<strong>IACNA:</strong> access-control barrier gate using LoRa radio communication between the gate controller and the receiving antenna to grant vehicle access.",
+            "<strong>Events aggregator (private agency):</strong> scraped about 15 public event websites in Monterrey (location, date, price, URL) with Requests, Selenium, and BeautifulSoup so the client could run its own events aggregator."
+          ]
+        }
+      ],
+      "technologies": ["Python", "R", "Flask", "MySQL", "MongoDB", "Microsoft SQL Server", "Docker", "JavaScript", "D3.js", "dc.js", "SVM", "Raspberry Pi", "PySerial", "RS-485", "LoRa", "PyInstaller", "Selenium", "BeautifulSoup", "ETL"]
     },
     {
       "role": "Backend Developer",
-      "tag": "FREELANCE",
-      "subtag": "Web scraping and backend developer",
-      "company": "Byprice (Remote, México)",
-      "project": null,
-      "dates": "July 2021 - December 2021",
-      "description": "Web scraper development and maintenance for around 10 major retailers (including Soriana and Benavides), focused on medications, plus a RESTful API backend for the Byprice platform.",
-      "achievements": [
-        "Web crawlers extracting pricing and product data (e.g. medication details) from major retail pages.",
-        "New backend service powering Byprice's price-comparison model, surfacing better prices than competing retailers.",
-        "Orders routed to local shipping carriers to keep delivery costs low."
-      ],
-      "technologies": ["Python", "GCP", "Docker", "Cloud run"]
-    },
-    {
-      "role": "Full Stack developer",
-      "tag": "FREELANCE",
-      "subtag": "Audit Platform",
-      "company": "Altos Hornos de México (On-site/Remote hybrid, México)",
-      "project": null,
-      "dates": "2018 - 2021",
-      "description": "Audit platform development for \"Secretaría del Trabajo\" norms. Auditors can audit a specific area from their device (tablet). Managers know the progress of the audit and the area in real time. If necessary, managers have a dashboard with interactive visualizations, and a report can be exported to PDF.",
-      "achievements": [
-        "Made audits faster and more agile, with information available immediately and organized evidence.",
-        "Managers and auditors know the progress in real time.",
-        "Automated PDF reports.",
-        "History record for each audit.",
-        "Removal of paper audits."
-      ],
-      "technologies": ["Python / Flask / ETL", "Docker", "R", "HTML/CSS", "JavaScript", "MySQL", "Mongo", "AWS"],
-      "subproject": {
-        "title": "CPK/PPK Real-Time Dashboard",
-        "description": "Development of a hot rolling process data visualization. Raw data is retrieved from Excel files, then processed to compute the CPK and PPK. All the information is stored in NoSQL (MongoDB) and SQL (MySQL). Interactive data visualization is plotted with D3.js, and reports can be exported as PDF."
-      }
-    },
-    {
-      "role": "Backend Developer",
-      "tag": "FREELANCE",
-      "subtag": "Micro services Backend",
-      "company": "Delmar Technology group (Remote, client: Payfare — Canada)",
-      "project": null,
-      "dates": "August 2018 - January 2019",
-      "description": "Support and development for a Python 3.7 backend API, consulting through Delmar for the Canadian company Payfare. Main activities: debugging and small feature changes (e.g. timezone handling).",
-      "achievements": [
-        "Gained hands-on experience with Docker and microservices architecture early in my career."
-      ],
-      "technologies": ["Python/Flask", "Docker", "MySQL", "AWS"]
-    },
-    {
-      "role": "Data Analyst",
-      "tag": "FREELANCE",
-      "subtag": "Product Classification",
-      "company": "Altos Hornos de México (On-site, México)",
-      "project": null,
-      "dates": "August 2015 - August 2016",
-      "description": "Development of a statistical model (SVM) for product classification using process data, detecting defects within the product from input process data.",
-      "achievements": [
-        "Reached ~85% confidence in experimental testing (the model did not reach production due to administrative reasons)."
-      ],
-      "technologies": ["Python/Flask/ETL", "R-project", "SVM", "XLSX", "AWS"]
+      "company": "Del Mar Technologies Group — Payfare",
+      "subtag": "Remote (client: Payfare, Canada)",
+      "dates": "Aug 2018 – Jan 2019",
+      "description": "Hired by Del Mar Technologies Group (Chile) and assigned to Payfare, a Canadian fintech company, supporting and developing a Python 3.7 / Flask microservices backend API: debugging and feature changes such as timezone handling. After the Payfare engagement, worked directly for Del Mar on a system integration and additional backend development. First professional software role, where I gained hands-on experience with Docker, Git workflows, and microservices architecture.",
+      "technologies": ["Python", "Flask", "Microservices", "Docker", "MySQL", "AWS", "Git"]
     }
   ],
-  "otherProjects": [
+  "earlyCareer": [
     {
-      "title": "Web scraping",
-      "tag": "FREELANCE",
-      "subtitle": "Data scraping for social events pages",
-      "company": "Private Agency",
-      "dates": "September 2020",
-      "description": "Consulting project: data scraped from public event HTML pages from Monterrey, Nuevo León, so the client could run their own promotions and have their site act as an events proxy/aggregator. Some of the data retrieved: location, date, price, event URL, among others. Some pages required Selenium, others just the requests library. All pages were parsed with the BeautifulSoup library.",
-      "technologies": ["Python", "requests", "Selenium", "BeautifulSoup"]
-    },
-    {
-      "title": "RS-485 communication",
-      "tag": "FREELANCE",
-      "subtitle": "Sending and receiving data",
-      "company": "Mabe de México",
-      "dates": "February 2021",
-      "description": "Communication with an injection machine through the RS-485 protocol. Algorithm development for the injection machine to read and write payloads. Successful construction of hexadecimal payloads.",
-      "technologies": ["Python", "pyserial", "RS-485", "Raspberry Pi"]
+      "title": "Supplier Quality Engineer",
+      "company": "KSR",
+      "subtitle": "Coahuila, México",
+      "dates": "2012 – 2014",
+      "description": "Managed supplier quality for automotive components, applying statistical analysis to inspection and production data to detect deviations and drive corrective actions with suppliers. Led PPAP submissions, Gage R&R studies, and quality campaigns, and maintained quality documentation and inspection formats.",
+      "technologies": ["Minitab", "SPC", "PPAP", "Gage R&R (MSA)", "Data Analysis"]
     }
   ],
-  "skills": {
-    "core": [
-      { "name": "Python (Flask / Django / FastAPI)", "level": 90 },
-      { "name": "AWS / Cloud (Lambda, SQS, DynamoDB, Amplify)", "level": 85 },
-      { "name": "Data & ETL (Pandas / NumPy / SciPy)", "level": 85 },
-      { "name": "Javascript / Typescript", "level": 80 }
-    ],
-    "databases": ["MySQL", "PostgreSQL", "MongoDB", "DynamoDB"],
-    "devopsTools": ["Docker", "Git", "ORM", "Serverless Framework"],
-    "webBasics": ["HTML/CSS", "JavaScript", "PHP"],
-    "others": ["R-project", "D3/DC.js", "Plumber", "Raspberry Pi / Arduino"],
-    "remoteTools": ["Slack", "Jira", "Confluence", "Notion", "Zoom", "Git"],
-    "learning": ["React", "Flutter", "TensorFlow", "LoRa", "TypeScript", "Vim", "Node"]
-  },
+  "skills": [
+    {
+      "group": "Languages & Frameworks",
+      "items": ["Python (FastAPI, Django, Flask)", "R", "JavaScript", "TypeScript", "Vue.js", "React", "Node.js", "PHP (Laravel)"]
+    },
+    {
+      "group": "AI & Automation",
+      "items": ["LangChain", "LangGraph", "LangSmith", "N8N", "Streamlit", "Claude Code", "Codex CLI", "GitHub Copilot", "Spec-Driven Development"]
+    },
+    {
+      "group": "Cloud",
+      "items": ["AWS (Lambda, S3, SQS, DynamoDB, Athena, Bedrock, Amplify)", "Azure (Container Apps, Front Door, Key Vault, Entra ID)", "GCP (Cloud Run)"]
+    },
+    {
+      "group": "Databases",
+      "items": ["PostgreSQL", "MySQL", "Microsoft SQL Server", "MongoDB", "DynamoDB"]
+    },
+    {
+      "group": "DevOps",
+      "items": ["Docker", "Terraform", "GitHub Actions", "Serverless Framework", "Git", "pytest"]
+    },
+    {
+      "group": "Data & Visualization",
+      "items": ["Pandas", "NumPy", "SciPy", "D3.js", "dc.js", "ETL pipelines", "Web scraping (Requests, Selenium, BeautifulSoup)"]
+    },
+    {
+      "group": "Statistics & Quality",
+      "items": ["SPC", "Cp/Cpk/Pp/Ppk", "Multivariate statistics", "SVM", "Minitab"]
+    },
+    {
+      "group": "IoT",
+      "items": ["Raspberry Pi", "Arduino", "PySerial", "RS-485", "LoRa"]
+    },
+    {
+      "group": "Collaboration",
+      "items": ["Slack", "Jira", "Confluence", "Notion", "Zoom"]
+    }
+  ],
+  "certifications": [
+    { "name": "AWS Cloud Practitioner", "status": "In progress" }
+  ],
   "education": [
     {
-      "degree": "Master in Industrial Engineering",
-      "school": "Technological Institute of Saltillo",
-      "dates": "2010 - 2012",
+      "degree": "Master of Science, Industrial Engineering",
+      "school": "Instituto Tecnológico de Saltillo",
+      "dates": "2010 – 2012",
       "note": "Thesis: \"Using ICA-SVM for process monitoring in the automotive industry\""
     },
     {
-      "degree": "Mechatronics Engineering",
-      "school": "Technological Institute of Saltillo",
-      "dates": "2005 - 2009",
+      "degree": "Bachelor of Engineering, Mechatronics",
+      "school": "Instituto Tecnológico de Saltillo",
+      "dates": "2005 – 2009",
       "note": null
     }
   ],
   "languages": [
     { "name": "Spanish", "level": "Native" },
-    { "name": "English", "level": "C1 - Professional Working Proficiency" }
+    { "name": "English", "level": "C1 — Professional working proficiency" }
   ],
-  "interests": ["Guitar", "Crossfit", "Cooking"],
-  "toyProjects": [
-    "LED Matrix",
-    "LoRA protocol",
-    "Telegram Bot",
-    "Twilio API",
-    "Web scraper",
-    "CMM checker using pyexe"
-  ]
+  "interests": ["Guitar", "CrossFit", "Cooking"],
+  "toyProjects": ["LED Matrix", "Telegram Bot", "Twilio API", "Web scraper"]
 }

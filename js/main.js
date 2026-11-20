@@ -30,7 +30,7 @@ function renderProfile(profile) {
 
   const list = document.getElementById("profile-contacts");
   profile.contacts.forEach((contact) => {
-    const li = el("li");
+    const li = el("li", contact.printOnly ? "print-only" : null);
     const icon = CONTACT_ICONS[contact.type] || "";
     const a = el("a", "contact-link", `<span class="contact-icon">${icon}</span><span>${contact.label}</span>`);
     a.href = contact.href;
@@ -49,6 +49,20 @@ function renderTechPills(container, technologies) {
     wrap.appendChild(el("span", "tech-pill", tech));
   });
   container.appendChild(wrap);
+}
+
+function renderExperienceSection(container, section) {
+  const sub = el("div", "subproject");
+  sub.appendChild(el("p", "subproject-title", section.title));
+  (section.paragraphs || []).forEach((text) => {
+    sub.appendChild(el("p", "subproject-description", text));
+  });
+  if (section.items && section.items.length) {
+    const ul = el("ul", "experience-achievements");
+    section.items.forEach((text) => ul.appendChild(el("li", null, text)));
+    sub.appendChild(ul);
+  }
+  container.appendChild(sub);
 }
 
 function renderExperience(experience) {
@@ -85,23 +99,18 @@ function renderExperience(experience) {
       item.appendChild(ul);
     }
 
+    (job.sections || []).forEach((section) => renderExperienceSection(item, section));
+
     if (job.technologies && job.technologies.length) {
       renderTechPills(item, job.technologies);
-    }
-
-    if (job.subproject) {
-      const sub = el("div", "subproject");
-      sub.appendChild(el("p", "subproject-title", job.subproject.title));
-      sub.appendChild(el("p", "subproject-description", job.subproject.description));
-      item.appendChild(sub);
     }
 
     list.appendChild(item);
   });
 }
 
-function renderOtherProjects(projects) {
-  const grid = document.getElementById("other-projects-list");
+function renderEarlyCareer(projects) {
+  const grid = document.getElementById("early-career-list");
 
   projects.forEach((project) => {
     const block = el("div", "project-block");
@@ -112,9 +121,6 @@ function renderOtherProjects(projects) {
     block.appendChild(head);
 
     const meta = el("div", "experience-meta");
-    if (project.tag) {
-      meta.appendChild(el("span", "tag", project.tag));
-    }
     meta.appendChild(el("span", "experience-subtag", project.subtitle));
     block.appendChild(meta);
     block.appendChild(el("span", "experience-dates", project.dates));
@@ -129,30 +135,12 @@ function renderOtherProjects(projects) {
   });
 }
 
-function renderSkillGroup(container, title, skills) {
-  const group = el("div", "skill-group");
-  group.appendChild(el("p", "skill-group-title", title));
-
-  skills.forEach((skill) => {
-    const item = el("div", "skill-item");
-    item.appendChild(el("div", "skill-name", skill.name));
-    const bar = el("div", "skill-bar-bg");
-    const fill = el("div", "skill-bar-fill");
-    fill.style.width = `${skill.level}%`;
-    bar.appendChild(fill);
-    item.appendChild(bar);
-    group.appendChild(item);
-  });
-
-  container.appendChild(group);
-}
-
 function renderTagGroup(container, title, tags) {
   const group = el("div", "skill-group");
   group.appendChild(el("p", "skill-group-title", title));
   const row = el("div", "tag-row");
   tags.forEach((tag) => {
-    row.appendChild(el("span", "tag tag-alt", tag));
+    row.appendChild(el("span", "tag tag-alt skill-tag", tag));
   });
   group.appendChild(row);
   container.appendChild(group);
@@ -160,15 +148,19 @@ function renderTagGroup(container, title, tags) {
 
 function renderSkills(skills) {
   const container = document.getElementById("skills-list");
-  renderSkillGroup(container, "Core Stack", skills.core);
-  renderTagGroup(container, "Databases", skills.databases);
-  renderTagGroup(container, "DevOps & Tools", skills.devopsTools);
-  renderTagGroup(container, "Web Basics", skills.webBasics);
-  renderTagGroup(container, "Others", skills.others);
-  if (skills.remoteTools && skills.remoteTools.length) {
-    renderTagGroup(container, "Remote Collaboration Tools", skills.remoteTools);
-  }
-  renderTagGroup(container, "Learning", skills.learning);
+  skills.forEach((skill) => renderTagGroup(container, skill.group, skill.items));
+}
+
+function renderCertifications(certifications) {
+  const list = document.getElementById("certifications-list");
+  certifications.forEach((cert) => {
+    const item = el("div", "language-item");
+    item.appendChild(el("span", null, cert.name));
+    if (cert.status) {
+      item.appendChild(el("span", "language-level", cert.status));
+    }
+    list.appendChild(item);
+  });
 }
 
 function renderEducation(education) {
@@ -209,13 +201,6 @@ function renderToyProjects(projects) {
   });
 }
 
-function setupPrintLink() {
-  document.getElementById("print-link").addEventListener("click", (event) => {
-    event.preventDefault();
-    window.print();
-  });
-}
-
 async function loadCV() {
   try {
     const response = await fetch("data/cv.json");
@@ -225,14 +210,13 @@ async function loadCV() {
     renderProfile(data.profile);
     renderSummary(data.summary);
     renderExperience(data.experience);
-    renderOtherProjects(data.otherProjects);
+    renderEarlyCareer(data.earlyCareer || []);
     renderSkills(data.skills);
+    renderCertifications(data.certifications || []);
     renderEducation(data.education);
     renderLanguages(data.languages);
     renderInterests(data.interests);
     renderToyProjects(data.toyProjects);
-    setupPrintLink();
-    setupDocxLink(data);
   } catch (error) {
     console.error(error);
     document.querySelector(".cv-container").innerHTML =
