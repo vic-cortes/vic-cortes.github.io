@@ -18,7 +18,7 @@
       "role": "Fullstack Engineer – Intermediate AI Engineer",
       "company": "Unosquare — Harvard Business School Online",
       "subtag": "Remote (client: HBSO, USA)",
-      "dates": "Aug 2022 – Jun 2026",
+      "dates": "Aug 2022 – Dec 2026",
       "sections": [
         {
           "title": "RBA Reporting API (Python/FastAPI, Azure)",
@@ -38,7 +38,7 @@
           "paragraphs": [
             "Developed new features and resolved defects for the HBSO SaaS platform, contributing to the maintenance and optimization of backend services using Python and Django. Worked within an Agile environment alongside cross-functional international teams to support ongoing platform improvements and delivery.",
             "Actively involved in AI-driven development: built and integrated intelligent workflows and agents using the LangChain ecosystem (LangChain, LangGraph, LangSmith), incorporating orchestration, tracing, and observability for LLM-based applications. Developed interactive dashboards and internal tools using Streamlit. Applied Spec-Driven Development (SDD) to define precise specifications that guide LLMs toward reliable, production-ready code, and leveraged AI-assisted development tools including Claude Code, Codex CLI, and GitHub Copilot. Automated complex workflows with N8N.",
-            "Refactored legacy modules to reduce technical debt and improve performance by approximately 30%. Collaborated with QA and DevOps teams on CI/CD pipelines and contributed to API documentation and onboarding materials."
+            "Refactored legacy modules to reduce technical debt. Collaborated with QA and DevOps teams on CI/CD pipelines and contributed to API documentation and onboarding materials."
           ]
         }
       ],
@@ -166,9 +166,7 @@
       "items": ["Slack", "Jira", "Confluence", "Notion", "Zoom"]
     }
   ],
-  "certifications": [
-    { "name": "AWS Cloud Practitioner", "status": "In progress" }
-  ],
+  "certifications": [],
   "education": [
     {
       "degree": "Master of Science, Industrial Engineering",

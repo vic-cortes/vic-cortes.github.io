@@ -153,6 +153,10 @@ function renderSkills(skills) {
 
 function renderCertifications(certifications) {
   const list = document.getElementById("certifications-list");
+  if (!certifications || !certifications.length) {
+    list.closest("section").hidden = true;
+    return;
+  }
   certifications.forEach((cert) => {
     const item = el("div", "language-item");
     item.appendChild(el("span", null, cert.name));
