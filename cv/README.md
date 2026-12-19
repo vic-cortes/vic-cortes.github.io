@@ -1,0 +1,24 @@
+# Versiones del CV
+
+CV de una página, en español, pensado para pasar filtros automáticos (ATS):
+una sola columna, sin tablas ni imágenes, encabezados estándar y palabras clave en texto plano.
+
+Esta carpeta vive en la rama `cv-versiones`, así que no cambia la página publicada en GitHub Pages.
+
+- `versiones/base/`: versión base. De aquí salen las versiones por vacante.
+- `versiones/<empresa-puesto>/`: una versión por vacante, con el perfil y las palabras clave ajustados.
+
+## Generar Word y PDF
+
+```bash
+python3 -m pip install python-docx
+python3 cv/build_cv.py cv/versiones/base/CV_Victor_Cortes_base.md
+```
+
+El PDF se genera con LibreOffice (`soffice`) si está instalado. Si no, abre el `.docx` y guárdalo como PDF.
+
+## Nueva versión por vacante
+
+1. Copia `versiones/base/` a `versiones/<empresa-puesto>/` y renombra el `.md`.
+2. Ajusta el título, el perfil y las habilidades con las palabras de la vacante.
+3. Corre `build_cv.py` sobre el nuevo `.md` y revisa que siga en una página.
