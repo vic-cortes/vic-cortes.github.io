@@ -32,3 +32,7 @@ Cada carpeta trae su `VACANTE.md` con las palabras clave de la vacante y las que
 - `lumina-agentes-ia/`: Lumina Software, Desarrollador de Agentes Autónomos sobre OpenClaw.
 - `lumina-fullstack-sr/`: Lumina Software, Desarrollador Fullstack Sr (FastAPI + Next.js, Azure).
 - `lumina-fastapi-soporte-l2/`: Lumina Software, Desarrollador FastAPI y Angular con enfoque en Soporte L2.
+- `kutir-backend-python/`: Kutir Technologies, Backend Developer - Ecommerce (Python).
+- `grupo-pissa-ia-python/`: Grupo PISSA, Desarrollador/a de Inteligencia Artificial / Python.
+
+Cada versión por vacante tiene su archivo en español y otro en inglés (terminado en `_EN`).
