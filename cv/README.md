@@ -22,3 +22,12 @@ El PDF se genera con LibreOffice (`soffice`) si está instalado. Si no, abre el 
 1. Copia `versiones/base/` a `versiones/<empresa-puesto>/` y renombra el `.md`.
 2. Ajusta el título, el perfil y las habilidades con las palabras de la vacante.
 3. Corre `build_cv.py` sobre el nuevo `.md` y revisa que siga en una página.
+
+## Versiones por vacante
+
+Cada carpeta trae su `VACANTE.md` con las palabras clave de la vacante y las que no se incluyeron porque no están en tu experiencia.
+
+- `oppscorp-forward-deployed-engineer/`: OPPSCORP, Forward Deployed Engineer – Agentes de IA (Senior).
+- `lumina-agentes-ia/`: Lumina Software, Desarrollador de Agentes Autónomos sobre OpenClaw.
+- `lumina-fullstack-sr/`: Lumina Software, Desarrollador Fullstack Sr (FastAPI + Next.js, Azure).
+- `lumina-fastapi-soporte-l2/`: Lumina Software, Desarrollador FastAPI y Angular con enfoque en Soporte L2.
