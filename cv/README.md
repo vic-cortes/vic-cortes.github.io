@@ -6,6 +6,7 @@ una sola columna, sin tablas ni imágenes, encabezados estándar y palabras clav
 Esta carpeta vive en la rama `cv-versiones`, así que no cambia la página publicada en GitHub Pages.
 
 - `versiones/base/`: versión base. De aquí salen las versiones por vacante.
+- `versiones/base-en/`: versión base en inglés, para vacantes o entrevistas en inglés.
 - `versiones/<empresa-puesto>/`: una versión por vacante, con el perfil y las palabras clave ajustados.
 
 ## Generar Word y PDF
