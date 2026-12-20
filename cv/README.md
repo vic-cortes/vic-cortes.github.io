@@ -34,5 +34,8 @@ Cada carpeta trae su `VACANTE.md` con las palabras clave de la vacante y las que
 - `lumina-fastapi-soporte-l2/`: Lumina Software, Desarrollador FastAPI y Angular con enfoque en Soporte L2.
 - `kutir-backend-python/`: Kutir Technologies, Backend Developer - Ecommerce (Python).
 - `grupo-pissa-ia-python/`: Grupo PISSA, Desarrollador/a de Inteligencia Artificial / Python.
+- `anyone-ai-software-developer/`: Anyone AI, Software Developer por proyecto (solo inglés).
+- `cobalto-fullstack-ai/`: Cobalto Talent, Full-Stack Software Developer (AI-Enabled) (solo inglés).
+- `muchored-backend-integrations/`: MuchoRed, Backend Senior – API Integrations (solo inglés).
 
 Cada versión por vacante tiene su archivo en español y otro en inglés (terminado en `_EN`).
